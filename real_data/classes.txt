@@ -1,0 +1,4 @@
+usb_drive
+weapon
+camera
+voice_recorder
